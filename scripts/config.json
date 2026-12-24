@@ -1,0 +1,23 @@
+{
+  "user": "Narek-D8v",
+  "exclude": ["Narek-D8v", "Test-project", "Gift_for_Varya", "Otkritka", "Casino"],
+  "projects": [
+    ["Системное и embedded", "arduino-web-compiler", "Kestrel", "Arduino CLI, GitHub Actions, Web Serial, Vercel", "рабочий", "Браузерная IDE для Arduino и ESP32"],
+    ["Системное и embedded", "RustRam", "RustRam", "Rust, Tauri 2, SQLite", "ранний", "Анализ RAM и процессов, очистка SSD"],
+    ["Приложения и боты", "open-nemesis", "Немуся", "Python, PySide6, SQLite", "активный", "Голосовой ИИ-ассистент для Windows"],
+    ["Приложения и боты", "Nemesis-bot", "Nemesis bot", "Python, aiogram 3", "рабочий", "Модерация Telegram-групп"],
+    ["Приложения и боты", "Uptimebot", "Ellis", "Python, aiogram, Mini App", "рабочий", "Мониторинг доступности в Telegram"],
+    ["Веб и инструменты", "gif-to-oled", "gif-to-oled", "JavaScript", "рабочий", "GIF в C-массивы для SSD1306"],
+    ["Веб и инструменты", "qvea", "Qvea", "Next.js, TypeScript, Supabase", "ранний", "Комнаты голосований с QR-кодом"],
+    ["Эксперименты", "testing", "Telegram userbot", "Python, Telethon", "эксперимент", "Юзербот: медиа, RP-команды, ИИ"],
+    ["Эксперименты", "Save_drive", "SafeDrive", "Python, Flask", "учебный", "Расчёт тормозного пути"],
+    ["Эксперименты", "Video-Downloader", "Video Downloader", "Python, yt-dlp", "учебный", "Скачивание видео и аудио"]
+  ],
+  "stack": [
+    ["Embedded", "Arduino, ESP32, SSD1306, Web Serial, arduino-cli", "Kestrel, gif-to-oled"],
+    ["Системы и desktop", "Rust, Tauri 2, Python, PySide6, SQLite", "RustRam, Немуся"],
+    ["Боты Telegram", "aiogram 3, Telethon, aiohttp, Mini Apps", "Nemesis bot, Ellis, userbot"],
+    ["Веб", "JavaScript, TypeScript, Next.js, React, Flask, Supabase", "Qvea, SafeDrive"],
+    ["Инфраструктура", "GitHub Actions, Vercel, Docker", "Kestrel, Qvea, Nemesis bot"]
+  ]
+}
