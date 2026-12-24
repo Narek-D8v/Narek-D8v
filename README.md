@@ -1,4 +1,5 @@
-# Narek
+# Narek-D8v
+
 
 Делаю инструменты на стыке железа, веба и Telegram: от браузерной IDE для Arduino и ESP32 до ботов и утилит для Windows.
 
