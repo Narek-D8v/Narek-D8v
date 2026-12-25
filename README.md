@@ -33,7 +33,7 @@
 | Проект | Суть | Стек | Статус | Push |
 |---|---|---|---|---|
 | [Немуся](https://github.com/Narek-D8v/open-nemesis) | Голосовой ИИ-ассистент для Windows | Python, PySide6, SQLite | активный | 2026-12 |
-| [Nemesis bot](https://github.com/Narek-D8v/Nemesis-bot) | Модерация Telegram-групп | Python, aiogram 3 | рабочий | 2026-08 |
+| [Nemesis bot](https://github.com/Narek-D8v/Nemesis-bot) | Модерация Telegram-групп | Python, aiogram 3 | рабочий | 2026-12 |
 | [Ellis](https://github.com/Narek-D8v/Uptimebot) | Мониторинг доступности в Telegram | Python, aiogram, Mini App | рабочий | 2026-07 |
 
 ### Веб и инструменты
