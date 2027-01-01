@@ -25,7 +25,7 @@
 
 | Проект | Суть | Стек | Статус | Push |
 |---|---|---|---|---|
-| [Kestrel](https://github.com/Narek-D8v/arduino-web-compiler) | Браузерная IDE для Arduino и ESP32 | Arduino CLI, GitHub Actions, Web Serial, Vercel | рабочий | 2026-12 |
+| [Kestrel](https://github.com/Narek-D8v/arduino-web-compiler) | Браузерная IDE для Arduino и ESP32 | Arduino CLI, GitHub Actions, Web Serial, Vercel | рабочий | 2027-01 |
 | [RustRam](https://github.com/Narek-D8v/RustRam) | Анализ RAM и процессов, очистка SSD | Rust, Tauri 2, SQLite | ранний | 2026-12 |
 
 ### Приложения и боты
