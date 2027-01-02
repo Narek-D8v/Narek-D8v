@@ -47,7 +47,7 @@
 
 | Проект | Суть | Стек | Статус | Push |
 |---|---|---|---|---|
-| [Telegram userbot](https://github.com/Narek-D8v/testing) | Юзербот: медиа, RP-команды, ИИ | Python, Telethon | эксперимент | 2026-12 |
+| [Telegram userbot](https://github.com/Narek-D8v/testing) | Юзербот: медиа, RP-команды, ИИ | Python, Telethon | эксперимент | 2027-01 |
 | [SafeDrive](https://github.com/Narek-D8v/Save_drive) | Расчёт тормозного пути | Python, Flask | учебный | 2026-12 |
 | [Video Downloader](https://github.com/Narek-D8v/Video-Downloader) | Скачивание видео и аудио | Python, yt-dlp | учебный | 2025-07 |
 <!-- projects:end -->
